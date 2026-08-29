@@ -8,7 +8,6 @@
 <img src="https://img.shields.io/badge/Unreal%20Engine-5.x-0E1128?logo=unrealengine&logoColor=white" alt="Unreal Engine">
 <img src="https://img.shields.io/badge/Curated%20by-SeeleAI-7C3AED" alt="Curated by SeeleAI">
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-<a href="README_zh-CN.md"><img src="https://img.shields.io/badge/Language-English%20%7C%20%E4%B8%AD%E6%96%87-blue" alt="Language: English and Chinese"></a>
 </p>
 
 <p><a href="README.md"><strong>English</strong></a> · <a href="README_zh-CN.md">中文</a></p>
@@ -20,6 +19,23 @@
 ## Build with AI
 
 Want to prototype an Unreal game faster? Try [SeeleAI Unreal Game Creator](https://www.seeles.ai/features/create/unreal-game).
+
+## Featured games and projects
+
+| Category | Project | What it provides |
+| --- | --- | --- |
+| Survival | [EpicSurvivalGame](https://github.com/tomlooman/EpicSurvivalGame) · license to verify | Third-person survival sample project |
+| Action & co-op | [ActionRoguelike](https://github.com/tomlooman/ActionRoguelike) · license to verify | C++ co-op action roguelike |
+| FPS template | [SimpleFPSTemplate](https://github.com/tomlooman/SimpleFPSTemplate) · license to verify | Simple C++ FPS template |
+| Action RPG | [ActionRPGGame](https://github.com/iniside/ActionRPGGame) · license to verify | UE4 action RPG starter kit |
+| Animation sample | [GASPALS](https://github.com/PolygonHive/GASPALS) · license to verify | UE5 animation sample with ALS layering |
+| Narrative systems | [FlowGraph](https://github.com/MothCocoon/FlowGraph) · license to verify | Node-based flow system for story-driven games |
+| Fighting framework | [NightSkyEngine](https://github.com/WistfulHopes/NightSkyEngine) · license to verify | C++ fighting game framework |
+| Life simulation | [LifePlay](https://github.com/Vinfamy-New/LifePlay) · MIT | UE4 life-simulation game |
+| FPS | [Project-Isolation](https://github.com/whoisEllie/Project-Isolation) · MIT | C++ first-person shooter |
+| Survival horror | [UnrealApocalypse](https://github.com/StenBone/UnrealApocalypse) · MIT | Unreal survival-horror game |
+| City building | [city-form](https://github.com/JonathanWMorris/city-form) · MIT | Open-source city-building game |
+| Backrooms | [Budget-Backrooms](https://github.com/dabardibid/Budget-Backrooms) · GPL-3.0 | UE4 single-player Backrooms game |
 
 ## Categories
 
